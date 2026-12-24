@@ -6,26 +6,27 @@
 
 Discover and compare language models, inference providers, MCP servers, and agent skills. OpenModels links registry data to its sources so you can check capabilities, context limits, prices, and API access terms before choosing a provider.
 
-[Website](https://openmodels.run/) · [Documentation](https://docs.openmodels.run/) · [API reference](https://api.openmodels.run/api/docs)
+[Website](https://openmodels.run/) · [Documentation](https://docs.openmodels.run/) · [API reference](https://api.openmodels.run/api/docs) · [Latest registry release](https://github.com/openmodelsrun/openmodels/releases/latest)
 
 ## Registry snapshot
 
 | Models | Inference providers | Model–provider mappings | Agent skills | MCP servers |
 |:---:|:---:|:---:|:---:|:---:|
-| 250 | 59 | 347 | 270 | 242 |
+| 268 | 65 | 438 | 270 | 242 |
 
-Counts verified on December 9, 2026. [Live registry statistics](https://api.openmodels.run/api/stats) · [Skills catalog](https://openmodels.run/skills) · [MCP catalog](https://openmodels.run/mcp)
+Counts verified on December 24, 2026. [Live registry statistics](https://api.openmodels.run/api/stats) · [Skills catalog](https://openmodels.run/skills) · [MCP catalog](https://openmodels.run/mcp)
 
 ## What OpenModels covers
 
-- **Models and providers.** Check model capabilities, modalities, licenses, context windows, and published benchmark results. See provider-specific model IDs, prices, endpoints, and access terms where available. [Models](https://openmodels.run/models) · [Providers](https://openmodels.run/providers)
+- **Models and providers.** Check model capabilities, licenses, and benchmarks. Compare API model IDs, prices, context windows, and response limits across providers. [Models](https://openmodels.run/models) · [Providers](https://openmodels.run/providers)
+- **Provider restrictions.** Check whether a partner serves requests, which inputs a route accepts, and whether the provider advertises tool calling. [Compare routes for DeepSeek V4.1 Flash 1214](https://openmodels.run/models/deepseek-v4-1-flash-1214#route-linkrra)
 - **Comparison and cost.** Compare models side by side, estimate API costs for your own workload, or find routes that fit a monthly budget. [Compare](https://openmodels.run/compare) · [Cost calculator](https://openmodels.run/calculator) · [Budget finder](https://openmodels.run/budget)
 - **Radar and telemetry.** Follow model releases, price changes, and endpoint retirements. Check provider availability, 30-day uptime history, and latency data where available. [Model Radar](https://openmodels.run/radar) · [Provider status](https://openmodels.run/status)
 - **Tools for agents.** Browse AI agent projects and frameworks, reusable skills, and MCP servers with tools, transports, and installation metadata. [Agents](https://openmodels.run/agents) · [Skills](https://openmodels.run/skills) · [MCP](https://openmodels.run/mcp)
 - **Insights.** Read analysis and practical guides on choosing models, buying inference, and building with agents. [Insights](https://openmodels.run/insights)
 - **API and CLI.** Query the registry through the public REST API or run `npx openmodels-cli models list` to browse from a terminal. [API reference](https://api.openmodels.run/api/docs) · [CLI documentation](https://github.com/openmodelsrun/cli#readme)
 
-The site interface is available in English, Russian, Spanish, German, French, Portuguese, Turkish, Polish, and Simplified Chinese.
+The site interface is available in English, Russian, Spanish, German, French, Portuguese, Turkish, Polish, Simplified Chinese, Japanese, and Korean.
 
 ## Public repositories
 
