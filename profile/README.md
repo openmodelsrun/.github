@@ -12,9 +12,11 @@ Discover and compare language models, inference providers, MCP servers, and agen
 
 | Models | Inference providers | Model–provider mappings | Agent skills | MCP servers |
 |:---:|:---:|:---:|:---:|:---:|
-| 268 | 65 | 438 | 270 | 242 |
+| 271 | 68 | 463 | 270 | 246 |
 
-Counts verified on December 24, 2026. [Live registry statistics](https://api.openmodels.run/api/stats) · [Skills catalog](https://openmodels.run/skills) · [MCP catalog](https://openmodels.run/mcp)
+Counts verified on December 27, 2026. [Live registry statistics](https://api.openmodels.run/api/stats) · [Skills catalog](https://openmodels.run/skills) · [MCP catalog](https://openmodels.run/mcp)
+
+[Registry v1.30.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.30.0) adds Arka 1.2 Max, INTELLECT-4, and Ling 3.3 Flash. See [Arka on BuildItOmi](https://openmodels.run/models/arka-1-2-max#route-builditomi) for an example of how a provider’s 262,144-token context window and 65,536-token response limit work together.
 
 ## What OpenModels covers
 
