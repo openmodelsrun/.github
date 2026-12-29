@@ -12,11 +12,11 @@ OpenModels is a community-maintained registry of AI models and inference provide
 
 | Models | Inference providers | Model–provider mappings | Agent skills | MCP servers |
 |:---:|:---:|:---:|:---:|:---:|
-| 271 | 71 | 488 | 270 | 247 |
+| 271 | 71 | 488 | 270 | 248 |
 
 Verified on December 29, 2026. The [active catalog](https://api.openmodels.run/api/catalog/routes) lists 484 routes. The registry also retains four mappings for the deprecated [Gemini 4 Argon](https://openmodels.run/models/gemini-4-argon).
 
-[Live registry statistics](https://api.openmodels.run/api/stats) · [Skills catalog](https://openmodels.run/skills) · [602 tools across 247 MCP servers](https://api.openmodels.run/api/v1/mcp/stats)
+[Live registry statistics](https://api.openmodels.run/api/stats) · [Skills catalog](https://openmodels.run/skills) · [606 tools across 248 MCP servers](https://api.openmodels.run/api/v1/mcp/stats)
 
 ## Recent additions
 
