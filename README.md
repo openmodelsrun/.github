@@ -1,21 +1,15 @@
 # OpenModels
 
-Open infrastructure for discovering and comparing LLM models.
-OpenModels is a community-driven project focused on normalizing the modern AI inference ecosystem — models, providers, pricing, rate limits, compatibility and capabilities.
+[OpenModels](https://openmodels.run/) is a community-maintained registry of AI models and inference providers. Use it to compare prices, limits, API compatibility, and observed availability.
 
-We aim to become the open source of truth for:
+This repository contains the [GitHub organization profile](profile/README.md) and its [banner](profile/og-image.jpg).
 
-- LLM models
-- inference providers
-- OpenAI-compatible APIs
-- pricing and rate limits
-- SDK compatibility
-- inference capabilities
-- provider implementations
+## Where to contribute
 
-## Architecture
+- [Model registry](https://github.com/openmodelsrun/openmodels) for model records, inference providers, pricing, and route restrictions.
+- [MCP servers](https://github.com/openmodelsrun/mcp) for tool schemas and connection settings.
+- [Agent skills](https://github.com/openmodelsrun/skills) for reusable tasks, prompts, and recommended models.
+- [CLI](https://github.com/openmodelsrun/cli) for the command-line client.
+- [Documentation](https://github.com/openmodelsrun/docs) for guides and the API reference.
 
-```text
-openmodels/     → public registry and schemas
-docs/           → architecture, roadmap, and specifications
-openmodels.run  → searchable intelligence platform
+See the [contribution guide](https://openmodels.run/contribute) for submission instructions.

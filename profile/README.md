@@ -4,7 +4,7 @@
 
 **Open Registry & Telemetry for AI Infrastructure**
 
-Discover and compare language models, inference providers, MCP servers, and agent skills. OpenModels links registry data to its sources so you can check capabilities, context limits, prices, and API access terms before choosing a provider.
+OpenModels is a community-maintained registry of AI models and inference providers. Compare prices, context windows, and response limits for the same model across providers. Follow the source links to check a provider’s terms, then try its API with a Quick Start example.
 
 [Website](https://openmodels.run/) · [Documentation](https://docs.openmodels.run/) · [API reference](https://api.openmodels.run/api/docs) · [Latest registry release](https://github.com/openmodelsrun/openmodels/releases/latest)
 
@@ -12,15 +12,21 @@ Discover and compare language models, inference providers, MCP servers, and agen
 
 | Models | Inference providers | Model–provider mappings | Agent skills | MCP servers |
 |:---:|:---:|:---:|:---:|:---:|
-| 271 | 68 | 463 | 270 | 246 |
+| 271 | 71 | 488 | 270 | 247 |
 
-Counts verified on December 27, 2026. [Live registry statistics](https://api.openmodels.run/api/stats) · [Skills catalog](https://openmodels.run/skills) · [MCP catalog](https://openmodels.run/mcp)
+Verified on December 29, 2026. The [active catalog](https://api.openmodels.run/api/catalog/routes) lists 484 routes. The registry also retains four mappings for the deprecated [Gemini 4 Argon](https://openmodels.run/models/gemini-4-argon).
 
-[Registry v1.30.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.30.0) adds Arka 1.2 Max, INTELLECT-4, and Ling 3.3 Flash. See [Arka on BuildItOmi](https://openmodels.run/models/arka-1-2-max#route-builditomi) for an example of how a provider’s 262,144-token context window and 65,536-token response limit work together.
+[Live registry statistics](https://api.openmodels.run/api/stats) · [Skills catalog](https://openmodels.run/skills) · [602 tools across 247 MCP servers](https://api.openmodels.run/api/v1/mcp/stats)
+
+## Recent additions
+
+Since [v1.30.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.30.0), [Flatkey](https://openmodels.run/providers/flatkey), [MartLLM](https://openmodels.run/providers/martllm), and [DropRouter](https://openmodels.run/providers/droprouter) have added 25 routes served by partners.
+
+Try [GLM-5.4](https://openmodels.run/models/glm-5-4#providers) to see how routing works. Compare the three providers’ prices and limits, then open Quick Start for TypeScript, Python, and cURL examples. Mistral EU is the default example.
 
 ## What OpenModels covers
 
-- **Models and providers.** Check model capabilities, licenses, and benchmarks. Compare API model IDs, prices, context windows, and response limits across providers. [Models](https://openmodels.run/models) · [Providers](https://openmodels.run/providers)
+- **Models and providers.** Check capabilities, licenses, benchmarks, and the model ID to send in an API request. [Models](https://openmodels.run/models) · [Providers](https://openmodels.run/providers)
 - **Provider restrictions.** Check whether a partner serves requests, which inputs a route accepts, and whether the provider advertises tool calling. [Compare routes for DeepSeek V4.1 Flash 1214](https://openmodels.run/models/deepseek-v4-1-flash-1214#route-linkrra)
 - **Comparison and cost.** Compare models side by side, estimate API costs for your own workload, or find routes that fit a monthly budget. [Compare](https://openmodels.run/compare) · [Cost calculator](https://openmodels.run/calculator) · [Budget finder](https://openmodels.run/budget)
 - **Radar and telemetry.** Follow model releases, price changes, and endpoint retirements. Check provider availability, 30-day uptime history, and latency data where available. [Model Radar](https://openmodels.run/radar) · [Provider status](https://openmodels.run/status)
